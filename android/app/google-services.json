@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241783079787",
+    "project_id": "gestarplus",
+    "storage_bucket": "gestarplus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241783079787:android:19dff48caa31dc9cf9822e",
+        "android_client_info": {
+          "package_name": "com.example.gestar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGaqBnPQ8n1nxDh7moOeN--s96Oelkg7Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
